@@ -1,0 +1,15 @@
+.gallery {
+  width: 100%;
+}
+
+.gallery-item {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+
+.gallery-photo {
+  display: block;
+  width: 100%;
+  height: auto;
+}

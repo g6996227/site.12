@@ -1,0 +1,78 @@
+.footer {
+  background-color: var(--light);
+}
+
+.footer-contacts {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 7.5rem 0;
+  font-style: normal;
+}
+
+.footer-contacts > *:last-child {
+  text-align: right;
+}
+
+.footer-text {
+  margin: 0 0 1rem;
+  font-size: 1.6rem;
+  font-weight: 500;
+  line-height: 1.1;
+  color: var(--gray-text);
+}
+
+.contacts-link {
+  font-size: 3.2rem;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: var(--letter-spacing);
+  text-decoration: none;
+  color: var(--primary);
+}
+
+.contacts-link:hover {
+  text-decoration: underline;
+}
+
+.footer-info {
+  padding: 4rem 0;
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.footer-nav {
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+}
+
+.nav-link {
+  font-size: 1.6rem;
+  line-height: 1.1;
+  text-decoration: none;
+  color: var(--gray-text);
+}
+
+.nav-link:hover {
+  text-decoration: underline;
+}
+
+.footer-payments {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.footer-payments-icon {
+  display: block;
+}

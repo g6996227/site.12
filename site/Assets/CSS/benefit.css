@@ -1,0 +1,60 @@
+.benefits {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  list-style: none;
+  margin: 15rem 0 0;
+  padding: 0 6.7rem;
+}
+
+.benefits-item {
+  display: flex;
+  align-items: center;
+  padding: 0 4.8rem;
+}
+
+.benefits-num {
+  flex-shrink: 0;
+  width: 9rem;
+  height: 9rem;
+  border-radius: 50%;
+  background-color: var(--light);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.7rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin-right: 3rem;
+}
+
+.benefits-text {
+  font-size: 2.2rem;
+  font-weight: 300;
+  line-height: 1.4;
+  color: var(--primary);
+}
+
+@media (max-width: 768px) {
+  .benefits {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2.5rem;
+    margin-top: 7rem;
+    padding: 0 5.5rem;
+  }
+
+  .benefits-item {
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .benefits-num {
+    font-size: 2.2rem;
+  }
+
+  .benefits-text {
+    font-size: 1.8rem;
+  }
+}

@@ -1,0 +1,24 @@
+.products {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+  margin-top: 10rem;
+}
+
+.products-item {
+  text-align: center;
+}
+
+.products-photo {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto 1.5rem;
+}
+
+.products-name {
+  margin: 0;
+  font-size: 2.4rem;
+  font-weight: 800;
+  color: var(--primary);
+}

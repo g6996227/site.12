@@ -1,0 +1,226 @@
+@import url("helpers.css");
+@import url("header.css");
+@import url("nav.css");
+@import url("button.css");
+@import url("hero.css");
+@import url("section.css");
+@import url("info.css");
+@import url("benefit.css");
+@import url("taglist.css");
+@import url("random-text.css");
+@import url("badge.css");
+@import url("reviews.css");
+@import url("slider.css");
+@import url("gallery.css");
+@import url("products.css");
+@import url("price.css");
+@import url("footer.css");
+@import url("social-list.css");
+@import url("move-up.css");
+@import url("burger-button.css");
+
+:root {
+  --primary: #161616;
+  --light: #ffffff;
+  --pink-light: #f02c5b;
+  --pink-dark: #8a1934;
+  --gray-text: #8c8c8c;
+  --letter-spacing: -0.03em;
+  --header-z: 1000;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Manrope", sans-serif;
+  font-weight: 400;
+  font-size: 1.6rem;
+  color: var(--primary);
+  background-color: var(--primary);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  margin: 0;
+}
+
+.container {
+  width: 100%;
+  max-width: 1410px;
+  padding: 0 3rem;
+  margin: 0 auto;
+}
+
+.hover-line,
+.hover-line:hover,
+.hover-line:focus,
+.hover-line:focus-visible,
+.nav-link,
+.nav-link:hover,
+.contacts-link,
+.contacts-link:hover {
+  text-decoration: none !important;
+}
+
+.hover-line {
+  position: relative;
+}
+
+.hover-line::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  z-index: 1;
+  width: 0;
+  height: 1px;
+  background-color: currentColor;
+  opacity: 0;
+  transform: translate3d(-50%, 4px, 0);
+  transition: width 0.2s linear, opacity 0.2s linear;
+}
+
+.hover-line:hover::after,
+.hover-line:focus-visible::after {
+  width: 100%;
+  opacity: 1;
+}
+
+.contacts-link.hover-line::after {
+  height: 2px;
+}
+
+.button,
+.button--primary,
+.button--gradient,
+.nav-link,
+.contacts-link,
+.social-list-link {
+  outline: none;
+  transition: background-color 0.2s linear, color 0.2s linear, opacity 0.2s linear, transform 0.2s linear;
+}
+
+.button:hover,
+.button:focus-visible {
+  background-color: #f4f6fa;
+}
+
+.button--primary:hover,
+.button--primary:focus-visible {
+  background-color: #262626;
+}
+
+.button--gradient {
+  position: relative;
+  overflow: hidden;
+}
+
+.button--gradient::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background-color: #ff6b8b;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s linear;
+}
+
+.button--gradient:hover::before,
+.button--gradient:focus-visible::before {
+  opacity: 0.22;
+}
+
+.button--gradient > span,
+.button--gradient > svg {
+  position: relative;
+  z-index: 2;
+}
+
+.button-icon {
+  stroke: var(--primary);
+  color: var(--primary);
+  transition: stroke 0.2s linear, color 0.2s linear;
+}
+
+.button:hover .button-icon,
+.button:focus-visible .button-icon {
+  stroke: #ff2b4e;
+  color: #ff2b4e;
+  opacity: 1;
+}
+
+.button--gradient .button-icon,
+.button--gradient:hover .button-icon,
+.button--gradient:focus-visible .button-icon {
+  stroke: var(--light);
+  color: var(--light);
+}
+
+.button-primary-icon {
+  stroke: var(--light);
+  color: var(--light);
+}
+
+.slider-arrows-icon,
+.random-icon {
+  stroke: var(--primary);
+}
+
+.move-up-icon {
+  stroke: var(--gray-text);
+  transition: stroke 0.2s linear, transform 0.2s linear;
+}
+
+.move-up:hover .move-up-icon,
+.move-up:focus-visible .move-up-icon {
+  stroke: #ff2b4e;
+  transform: translateY(-3px);
+}
+
+.button-primary-icon {
+  stroke: var(--primary);
+  color: var(--primary);
+  opacity: 0;
+  transform: translateX(-6px);
+  transition: opacity 0.2s linear, transform 0.2s linear, stroke 0.2s linear, color 0.2s linear;
+}
+
+.button:hover .button-primary-icon,
+.button:focus-visible .button-primary-icon,
+.button--primary:hover .button-primary-icon,
+.button--primary:focus-visible .button-primary-icon {
+  stroke: var(--light);
+  color: var(--light);
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.reviews {
+  position: relative;
+}
+
+.reviews-item {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+}
+
+.reviews-item.is-active {
+  position: relative;
+  opacity: 1;
+  pointer-events: auto;
+}

@@ -1,0 +1,16 @@
+.price {
+  margin: 10rem 0 3rem;
+  font-size: 9.6rem;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: var(--letter-spacing);
+  text-align: center;
+  color: var(--primary);
+}
+
+.price s {
+  margin-right: 2rem;
+  font-size: 6.4rem;
+  font-weight: 800;
+  opacity: 0.6;
+}

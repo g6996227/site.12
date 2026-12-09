@@ -1,0 +1,57 @@
+.burger-button {
+  position: relative;
+  display: block;
+  width: 3.5rem;
+  height: 2.2rem;
+  padding: 0;
+  background-color: transparent;
+  border: none;
+  font-size: 0;
+  color: transparent;
+  cursor: pointer;
+}
+
+.burger-button span,
+.burger-button span::before,
+.burger-button span::after {
+  display: block;
+  width: 100%;
+  height: 2px;
+  background-color: var(--light);
+  transition: transform 0.2s linear, background-color 0.2s linear;
+}
+
+.burger-button span {
+  position: relative;
+}
+
+.burger-button span::before,
+.burger-button span::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  z-index: 1;
+}
+
+.burger-button span::before {
+  top: 0;
+}
+
+.burger-button span::after {
+  bottom: 0;
+}
+
+.burger-button.active span {
+  background-color: transparent;
+}
+
+.burger-button.active span::before {
+  top: 50%;
+  transform: rotate(45deg);
+}
+
+.burger-button.active span::after {
+  top: 50%;
+  bottom: auto;
+  transform: rotate(-45deg);
+}
